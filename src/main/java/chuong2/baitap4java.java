@@ -16,12 +16,12 @@ public class baitap4java {
     }
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner Scanner = new Scanner(System.in);
 
         System.out.print("Nhập x: ");
-        int x = scanner.nextInt();
+        int x = Scanner.nextInt();
         System.out.print("Nhập y: ");
-        int y = scanner.nextInt();
+        int y = Scanner.nextInt();
 
         baitap4java phepTinh = new baitap4java(x, y);
         System.out.println("Tổng hai số là: " + phepTinh.tinhTong());
