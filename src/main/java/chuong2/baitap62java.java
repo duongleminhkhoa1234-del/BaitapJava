@@ -8,7 +8,17 @@ public class baitap62java {
     public String tenSp;
     public double donGia;
     public double giamGia;
+    public baitap62java() {
+        this.tenSp = "";
+        this.donGia = 0.0;
+        this.giamGia = 0.0;
+    }
 
+    public baitap62java(String tenSp, double donGia, double giamGia) {
+        this.tenSp = tenSp;
+        this.donGia = donGia;
+        this.giamGia = giamGia;
+    }
     public double getThueNhapKhau() {
         return donGia * 0.1;
     }
@@ -36,3 +46,4 @@ public class baitap62java {
         sp.xuat();
     }
 }
+

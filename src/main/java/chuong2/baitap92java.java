@@ -29,7 +29,7 @@ public String getTenSp() { return tenSp; }
     }
 
     public static void main(String[] args) {
-        new SanPham("Laptop", 15000000, 500000).xuat();
-        new SanPham("Chuot", 200000).xuat();
+        new baitap92java("Laptop", 15000000, 500000).xuat();
+        new baitap92java("Chuot", 200000).xuat();
     }
 }

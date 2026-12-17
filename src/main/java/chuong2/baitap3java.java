@@ -15,6 +15,7 @@ private static final Scanner INPUT = new Scanner(System.in);
         this.cccd = cccd;
     }
     public void nhap() {
+        Scanner sc = new Scanner(System.in);
         System.out.print("Nhập họ tên: ");
         hoTen = INPUT.nextLine();
         System.out.print("Nhập căn cước công dân: ");
