@@ -3,7 +3,9 @@ package chuong2;
 import java.util.Scanner;
 
 public class baitap62java {
-public String tenSp;
+    private static final Scanner INPUT = new Scanner(System.in);
+
+    public String tenSp;
     public double donGia;
     public double giamGia;
 
@@ -12,13 +14,13 @@ public String tenSp;
     }
 
     public void nhap() {
-        Scanner Scanner= new Scanner(System.in);
         System.out.print("Nhap ten san pham: ");
-        tenSp = Scanner.nextLine();
+        tenSp = INPUT.nextLine();
         System.out.print("Nhap don gia: ");
-        donGia = Scanner.nextDouble();
+        donGia = INPUT.nextDouble();
         System.out.print("Nhap giam gia: ");
-        giamGia = Scanner.nextDouble();
+        giamGia = INPUT.nextDouble();
+        INPUT.nextLine();
     }
 
     public void xuat() {
