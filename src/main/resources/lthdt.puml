@@ -1,0 +1,21 @@
+@startuml bai1
+
+
+
+
+skinparam ClassStereotypeFontSize 14
+
+class HCN{
+    -chieudai : int
+    -chieurong : int
+    +HCN()
+    +HCN(chieudai : int, chieurong : int
+    +tinhchuvi() : int
+    +tinhdientich() : int
+}
+class hinh{
+    +hinh()
+}
+hinh <|-- HCN : quan he ke thua
+
+@enduml
